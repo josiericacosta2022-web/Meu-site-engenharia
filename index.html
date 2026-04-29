@@ -1,0 +1,51 @@
+<h1>Josi na Engenharia</h1>
+<p>Bem vindo ao meu site</p>
+<p>Academica de engenharia civil compartilhando estudos, aprendizados e evolução profissional.</p>
+ <p>Aqui começa minha história na engenharia</p>
+</div>
+<a href="#trajetoria">
+  <button>Minha trajetória</button>
+</a>
+<button onclick="curtir(this)">❤️ curtir</button>
+<span>0</span>
+<div id="trajetória">
+body{
+  background:#50C878;
+  text-align:center;
+  font-family:arial;
+  padding:50px;
+  {
+    h1{
+      color:white;
+      font-size:60px;
+    }
+    p{
+      font-size:22px;
+    }
+    button{
+      background:#50c878;
+      color:white;
+      border:none;
+      padding:15px 30px;
+      font-size:20px
+        border-radius:10px;
+      cursor:pointer;
+    }
+    button:hover{
+      background:#f0f0f0;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  function curtir(botao){
+  let contador= botao.nextElementSibling;
+  if(botao.classList.contains("ativo")){
+    contador.innerText--;
+   botao.classList.remove("ativo");
+   botao. innerHTML = "🤍 curtir";
+  } else {
+    contador.innerText++;
+    botao.classList.add("ativo");
+    botao.innerHTML = " ❤️curtido";
+   }     
+  }
